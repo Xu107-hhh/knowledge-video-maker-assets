@@ -1,0 +1,7 @@
+node_modules/
+*.tgz
+*.tmp
+.DS_Store
+Thumbs.db
+.v2c/
+.video_agent/

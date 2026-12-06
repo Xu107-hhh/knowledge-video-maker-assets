@@ -1,0 +1,8 @@
+{
+  "name": "knowledge-video-maker-assets",
+  "version": "1.2.0",
+  "description": "knowledge-video-maker 技能的随包素材：思源宋体和思源黑体的子集（SIL OFL 1.1）、Scott Buckley 的十首配乐片段（CC BY 4.0）、拍点目录。技能第一次运行时自动获取。",
+  "license": "SEE LICENSE IN README.md",
+  "publishConfig": { "access": "public" },
+  "files": ["assets", "README.md"]
+}
